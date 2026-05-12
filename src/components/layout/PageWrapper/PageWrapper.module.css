@@ -1,0 +1,17 @@
+.main {
+  flex: 1;
+  min-width: 0;
+  background: var(--color-bg);
+}
+
+.inner {
+  padding: var(--space-5);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .inner {
+    padding: var(--space-4);
+  }
+}

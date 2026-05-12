@@ -1,0 +1,4 @@
+.btn {
+  padding: var(--space-2);
+  min-width: 40px;
+}
